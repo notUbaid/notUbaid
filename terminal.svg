@@ -97,22 +97,22 @@
 
       <!-- ls shipped -->
       <text y="68" clip-path="url(#c2)"><tspan class="prompt">$</tspan> <tspan class="cmd-text">ls ./shipped/</tspan></text>
-      <text y="92" class="out2"><tspan class="path">ahmedabadmetro/</tspan>   <tspan class="path">kontxt/</tspan>   <tspan class="path">cloud-alert-triage/</tspan></text>
-      <text y="116" class="out3"><tspan class="path">inventra/</tspan>         <tspan class="path">veda/</tspan>     <tspan class="path">theChocoMunch/</tspan></text>
+      <text y="92" class="out2"><tspan x="0" class="path">ahmedabadmetro/</tspan><tspan x="155" class="path">cepa/</tspan><tspan x="265" class="path">hisaab/</tspan><tspan x="400" class="path">regexlab/</tspan></text>
+      <text y="116" class="out3"><tspan x="0" class="path">swipeclean/</tspan><tspan x="155" class="path">paridhi/</tspan><tspan x="265" class="path">verseengine/</tspan><tspan x="400" class="path">cloud-alert-triage/</tspan></text>
 
       <!-- cat stats.json -->
       <text y="160" clip-path="url(#c3)"><tspan class="prompt">$</tspan> <tspan class="cmd-text">cat ./stats.json</tspan></text>
       <text y="184" class="j1"><tspan class="dim">{</tspan></text>
-      <text y="208" class="j2"><tspan x="20" class="key">"contributions_this_year"</tspan><tspan class="dim">:</tspan> <tspan class="num">908</tspan><tspan class="dim">,</tspan></text>
-      <text y="232" class="j3"><tspan x="20" class="key">"commits_june_2026"</tspan><tspan class="dim">:</tspan> <tspan class="num">262</tspan><tspan class="dim">,</tspan></text>
-      <text y="256" class="j4"><tspan x="20" class="key">"hackathon_wins"</tspan><tspan class="dim">:</tspan> <tspan class="str">"2x finalist (IIT Gandhi. + PDEU)"</tspan><tspan class="dim">,</tspan></text>
-      <text y="280" class="j5"><tspan x="20" class="key">"top_language"</tspan><tspan class="dim">:</tspan> <tspan class="str">"TypeScript (37%)"</tspan><tspan class="dim">,</tspan></text>
-      <text y="304" class="j6"><tspan x="20" class="key">"live_users"</tspan><tspan class="dim">:</tspan> <tspan class="str">"1000+ on AhmMetro"</tspan></text>
+      <text y="208" class="j2"><tspan x="20" class="key">"contributions_last_yr"</tspan><tspan class="dim">:</tspan> <tspan class="num">3939</tspan><tspan class="dim">,</tspan></text>
+      <text y="232" class="j3"><tspan x="20" class="key">"peak_day_commits"</tspan><tspan class="dim">:</tspan> <tspan class="num">103</tspan><tspan class="dim">,</tspan></text>
+      <text y="256" class="j4"><tspan x="20" class="key">"hackathon_wins"</tspan><tspan class="dim">:</tspan> <tspan class="str">"2x podium (IITG · PDEU) + SIH26031"</tspan><tspan class="dim">,</tspan></text>
+      <text y="280" class="j5"><tspan x="20" class="key">"top_language"</tspan><tspan class="dim">:</tspan> <tspan class="str">"TypeScript (59%) · Python · Go · Kotlin"</tspan><tspan class="dim">,</tspan></text>
+      <text y="304" class="j6"><tspan x="20" class="key">"ahm_metro_30d"</tspan><tspan class="dim">:</tspan> <tspan class="str">"1,885 visitors · 3,858 views (+70%)"</tspan></text>
       <text y="328" class="j7"><tspan class="dim">}</tspan></text>
 
       <!-- git log -->
       <text y="372" clip-path="url(#c4)"><tspan class="prompt">$</tspan> <tspan class="cmd-text">git log --oneline -1</tspan></text>
-      <text y="396" class="out4"><tspan class="hash">a4f92c1</tspan> <tspan fill="#f0883e">feat:</tspan> ship kontxt v1</text>
+      <text y="396" class="out4"><tspan class="hash">ec31ac0</tspan> <tspan fill="#f0883e">feat(ui):</tspan> link pattern to explanation &amp; expand lessons</text>
 
       <!-- cursor -->
       <text y="444" clip-path="url(#c5)"><tspan class="prompt">$</tspan> <tspan class="blink" dx="5">_</tspan></text>
