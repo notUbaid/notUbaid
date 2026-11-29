@@ -22,7 +22,7 @@
 <br/>
 
 <div align="center">
-  <img src="./terminal.svg?v=2" alt="Terminal" width="100%"/>
+  <img src="./terminal.svg?v=3" alt="Terminal" width="100%"/>
 </div>
 
 <br/>
@@ -30,7 +30,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/3,900%2B_Contributions-238636?style=for-the-badge&logo=github&logoColor=white" alt="Contributions"/>
   <img src="https://img.shields.io/badge/2x_Hackathon_Finalist-8957e5?style=for-the-badge&logo=trophy&logoColor=white" alt="Hackathons"/>
-  <a href="https://www.ahmedabadmetro.site"><img src="https://img.shields.io/badge/3.8K%2B_Monthly_Views-1f6feb?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="AhmMetro Traffic"/></a>
+  <a href="https://www.ahmedabadmetro.site"><img src="https://img.shields.io/badge/4K%2B_Monthly_Visits-1f6feb?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="AhmMetro Traffic"/></a>
   <a href="https://play.google.com/store/apps/details?id=ahmedabadmetro.site"><img src="https://img.shields.io/badge/Play_Store_Live-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="AhmMetro on Google Play"/></a>
 </div>
 
@@ -87,11 +87,11 @@ Everything executes **100% locally in the browser** — [Source](https://github.
 <td width="50%" valign="top">
 
 ### [AhmMetro](https://www.ahmedabadmetro.site) · [Play Store](https://play.google.com/store/apps/details?id=ahmedabadmetro.site) · [GitHub](https://github.com/notUbaid/ahmedabadmetro)
-Offline-first PWA &amp; Android app (live on Google Play) for Ahmedabad–Gandhinagar Metro. Dijkstra routing across 53 stations, 4 lines, 725 schedules, 2,756 pre-rendered SEO routes, and 0.34ms direct lookups. **1,885 visitors &amp; 3,858 views (+70%)** in the last 30 days.
+Offline-first PWA &amp; Android app (**live on Google Play, v16**) for Ahmedabad–Gandhinagar Metro. Dijkstra routing across 53 stations, 4 lines, 725 schedules, 2,756 pre-rendered SEO routes, and 0.34ms direct lookups. Serving **4,000+ monthly visits**.
 
 <sub>
 
-`React 19` `TypeScript` `Vite` `PWA / TWA` `Vitest (150 tests)`
+`React 18` `TypeScript` `Vite` `PWA / TWA` `Vitest (150 tests)`
 
 </sub>
 

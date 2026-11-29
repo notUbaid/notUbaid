@@ -107,7 +107,7 @@
       <text y="232" class="j3"><tspan x="20" class="key">"peak_day_commits"</tspan><tspan class="dim">:</tspan> <tspan class="num">103</tspan><tspan class="dim">,</tspan></text>
       <text y="256" class="j4"><tspan x="20" class="key">"hackathon_wins"</tspan><tspan class="dim">:</tspan> <tspan class="str">"2x podium (IITG · PDEU) + SIH26031"</tspan><tspan class="dim">,</tspan></text>
       <text y="280" class="j5"><tspan x="20" class="key">"top_language"</tspan><tspan class="dim">:</tspan> <tspan class="str">"TypeScript (59%) · Python · Go · Kotlin"</tspan><tspan class="dim">,</tspan></text>
-      <text y="304" class="j6"><tspan x="20" class="key">"ahm_metro_30d"</tspan><tspan class="dim">:</tspan> <tspan class="str">"1,885 visitors · 3,858 views (+70%)"</tspan></text>
+      <text y="304" class="j6"><tspan x="20" class="key">"ahm_metro"</tspan><tspan class="dim">:</tspan> <tspan class="str">"4K+ monthly visits · Play Store live"</tspan></text>
       <text y="328" class="j7"><tspan class="dim">}</tspan></text>
 
       <!-- git log -->
